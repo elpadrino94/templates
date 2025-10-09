@@ -1,0 +1,85 @@
+/* style.css */
+
+/* NAVBAR CSS */
+
+.navbar-brand{
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: #ffa600ef;
+}
+
+.navbar{
+    background-color: #06a506;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 25px;
+}
+.me-auto .nav-item{
+    list-style: none;
+    margin-left: 30px;
+}
+
+.me-auto .nav-item .nav-link{
+    font-size: 1.2rem;
+    color: #ffff;
+    font-weight: bold;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+.me-auto .nav-item .nav-link:hover{
+    color: blue;
+    transform: scale(0.5s);
+}
+
+.nav-item .btn{
+    color: #ffff;
+    font-weight: bold;
+    background-color: #0474dd;
+    font-size: 1.2rem;
+    border-radius: 2px;
+}
+
+.nav-item .btn:hover{
+    background-color: #9c9797;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+.card-img-top {
+  object-fit: cover;
+  height: 200px;
+}
+
+.card {
+  overflow: hidden;
+}
+
+footer {
+  position: relative;
+  bottom: 0;
+  width: 100%;
+  background-color: #06a506;
+  font-size: 1.2rem;
+}
+
+
+/* DETAIL PAGE CSS */
+/* Justification du texte */
+.text-justify {
+  text-align: justify;
+}
+
+/* Hauteur fixe pour images d'article dans cards */
+.card-img-top {
+  object-fit: cover;
+  height: 200px;
+}
+
+/* Footer toujours en bas */
+footer {
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}
